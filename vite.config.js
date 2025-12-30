@@ -8,5 +8,13 @@ export default defineConfig({
     react(),
     tailwindcss(),
   ],
+  build: {
+    rollupOptions: {
+      input: {
+        form: "form.html",
+        joke_generator: "joke.html"
+      }
+    }
+  }
 
 })
